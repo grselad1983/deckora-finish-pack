@@ -3,11 +3,6 @@
 **Your agent drafts. Deckora finishes.**
 
 > **Free and open source (MIT).**
-> Prepared for internal review only. Do not publish, distribute, list in
-> a skill/MCP directory, or present as a live product until Elad
-> explicitly approves. Nothing in this pack requires an account, an API
-> key, or payment — and nothing here should be sold or linked as buyable
-> yet (see "What's live vs. concept" below).
 
 The Finish Pack is one free agent skill plus templates, examples, and
 small local scripts that teach any AI agent to *finish* work properly:

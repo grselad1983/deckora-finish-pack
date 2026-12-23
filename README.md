@@ -2,7 +2,7 @@
 
 **Your agent drafts. Deckora finishes.**
 
-> **STATUS: INTERNAL DRAFT — not published (2026-12-23).**
+> **Free and open source (MIT).**
 > Prepared for internal review only. Do not publish, distribute, list in
 > a skill/MCP directory, or present as a live product until Elad
 > explicitly approves. Nothing in this pack requires an account, an API
